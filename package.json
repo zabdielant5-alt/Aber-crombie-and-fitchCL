@@ -1,0 +1,20 @@
+{
+  "name": "hollister-backend",
+  "version": "1.0.0",
+  "description": "API REST para Sistema de Gestión Hollister Co.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "express": "^4.22.3",
+    "express-session": "^1.19.0",
+    "mysql2": "^3.22.3"
+  },
+  "devDependencies": {
+    "nodemon": "^1.0.2"
+  }
+}
